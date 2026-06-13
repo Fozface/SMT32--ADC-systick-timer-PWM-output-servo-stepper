@@ -1,0 +1,3 @@
+C:/Users/tfaty/Projects/STM32/stm32f070f6p_PWM_ADC_STEPPER_V2/build/CMakeFiles/STM32F070F6P.elf.dir
+C:/Users/tfaty/Projects/STM32/stm32f070f6p_PWM_ADC_STEPPER_V2/build/CMakeFiles/edit_cache.dir
+C:/Users/tfaty/Projects/STM32/stm32f070f6p_PWM_ADC_STEPPER_V2/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build (CMake all)",
+      "type": "shell",
+      "command": "C:/Program Files/CMake/bin/cmake.exe",
+      "args": [
+        "--build",
+        "${workspaceFolder}/build",
+        "--target",
+        "all"
+      ],
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Flash (OpenOCD)",
+      "type": "shell",
+      "command": "C:/msys64/ucrt64/bin/openocd.exe",
+      "args": [
+        "-s",
+        "C:/msys64/ucrt64/share/openocd/scripts",
+        "-f",
+        "interface/stlink.cfg",
+        "-f",
+        "target/stm32f0x.cfg",
+        "-c","program C:/Users/tfaty/Projects/STM32/${workspaceFolderBasename}/build/STM32F070F6P.elf verify reset exit"
+
+        
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
