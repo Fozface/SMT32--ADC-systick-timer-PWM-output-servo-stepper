@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"C:/Users/tfaty/Projects/STM32/stm32f070f6p_PWM_ADC_STEPPER_V2/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
