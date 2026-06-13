@@ -2,7 +2,7 @@
   "terminal.integrated.automationProfile.windows": {
     "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"
   },
-  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
 
   "cmake.cmakePath": "C:/Program Files/CMake/bin/cmake.exe",
   "cmake.ninjaPath": "C:/ninja-win/ninja.exe",
