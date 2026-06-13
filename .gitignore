@@ -1,6 +1,7 @@
 # build output
 Debug/
 Release/
+#this is the important one, it is the default build output folder for cmake
 build/
 
 # compiler output
