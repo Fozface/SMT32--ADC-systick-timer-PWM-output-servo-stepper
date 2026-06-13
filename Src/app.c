@@ -83,9 +83,6 @@ void app_run(void)
             //     break;
             // }
 
-
-
-            
             // stepper_control(); //<! this will read the ADC value and adjust the stepper motor speed accordingly based on the ADC input
         }
     }
