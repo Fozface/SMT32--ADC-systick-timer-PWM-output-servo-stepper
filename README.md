@@ -1,4 +1,5 @@
 # STM32F070F6P PWM ADC Servo/Stepper Control
+this was created using AI Codex in VSCode and may contain mistakes or inaccuracies 
 
 Bare-metal STM32F070F6P firmware using CMSIS register-level code. The active application reads two ADC channels and maps them to two servo-style PWM outputs.
 
